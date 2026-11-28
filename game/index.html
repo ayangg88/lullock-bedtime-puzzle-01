@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  /* The page is just a dark frame for the canvas: no network, no fonts. */
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1226;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  .wrap {
+    text-align: center;
+    padding: 24px 0 12px;
+  }
+  canvas {
+    display: block;
+    width: 960px;
+    height: 600px;
+    max-width: 96vw;
+    max-height: 78vh;
+    border-radius: 18px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    cursor: grab;
+  }
+  canvas:active { cursor: grabbing; }
+  .hint {
+    color: #7d76a3;
+    font-size: 13px;
+    font-style: italic;
+    margin: 14px 0 0;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="960" height="600" aria-label="Lullock: turn the three rings and settle five constellations, then breathe"></canvas>
+    <p class="hint">drag a ring, or press 1 2 3 and the arrow keys &middot; M mutes &middot; five constellations, then four slow breaths</p>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
